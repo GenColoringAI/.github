@@ -1,33 +1,27 @@
 <p align="center">
   <a href="https://gencoloring.ai">
-    <img src="../assets/logo.png" alt="GenColoring AI logo" width="104" />
+    <img src="../assets/logo.png" alt="GenColoring AI logo" width="112" />
   </a>
 </p>
 
-<h1 align="center">GenColoring AI</h1>
 
-<p align="center">
-  Create printable coloring pages from prompts, photos, and names.
-</p>
+# GenColoring AI
 
-<p align="center">
-  <a href="https://gencoloring.ai">Website</a> ·
-  <a href="https://github.com/GenColoringAI/gencoloring">Public repository</a> ·
-  <a href="mailto:contact@gencoloring.ai">Support</a>
-</p>
+GenColoring AI turns photos, prompts, and names into printable coloring pages, then lets users print, download, or color line art in the browser.
 
-<p align="center">
-  <a href="https://gencoloring.ai">
-    <img src="../assets/coloring-page-preview.webp" alt="Example AI-generated printable coloring page" width="620" />
-  </a>
-</p>
+## Official Resources
 
-This GitHub organization is the public home for GenColoring product communication:
+- Website: [gencoloring.ai](https://gencoloring.ai)
+- Public repository: [GenColoringAI/gencoloring](https://github.com/GenColoringAI/gencoloring)
+- Feedback and issues: [github.com/GenColoringAI/gencoloring/issues](https://github.com/GenColoringAI/gencoloring/issues)
+- Roadmap: [ROADMAP.md](https://github.com/GenColoringAI/gencoloring/blob/main/ROADMAP.md)
+- Support: contact@gencoloring.ai
 
-- Official public repository: [GenColoringAI/gencoloring](https://github.com/GenColoringAI/gencoloring)
-- Product roadmap notes
-- Bug reports and feature requests
-- Public documentation and support guidance
-- Community discussion for printable coloring workflows
+## Product Areas
 
-The core GenColoring product is not open-source. Public repositories under this organization are used for documentation, feedback, examples, and product communication unless a repository states otherwise.
+- Convert photos into clean printable coloring pages.
+- Generate coloring pages from text prompts with optional reference images.
+- Create name coloring pages with bubble, geometric, graffiti, rounded, and decorative styles.
+- Use the browser coloring editor with fill, brush, palettes, undo, redo, reset, save, and PNG download.
+
+This organization profile points to the official public GitHub resources for GenColoring AI. Production source code and private operational configuration are not published here.
