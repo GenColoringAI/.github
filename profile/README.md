@@ -11,9 +11,9 @@ GenColoring AI turns photos, prompts, and names into printable coloring pages, t
 
 ## Official Resources
 
-- Website: [gencoloring.ai](https://gencoloring.ai)
+- Website: [GenColoring AI coloring page generator](https://gencoloring.ai)
 - Public repository: [GenColoringAI/gencoloring](https://github.com/GenColoringAI/gencoloring)
-- Feedback and issues: [github.com/GenColoringAI/gencoloring/issues](https://github.com/GenColoringAI/gencoloring/issues)
+- Feedback and issues: [GenColoring AI public feedback on GitHub](https://github.com/GenColoringAI/gencoloring/issues)
 - Roadmap: [ROADMAP.md](https://github.com/GenColoringAI/gencoloring/blob/main/ROADMAP.md)
 - Support: contact@gencoloring.ai
 
